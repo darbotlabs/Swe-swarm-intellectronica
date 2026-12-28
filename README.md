@@ -2,6 +2,11 @@
 
 **[`@intellectronica`](https://intellectronica.net/)'s agent skills**
 
+## Documentation
+
+- [Repository guide](docs/index.md) — setup, quick start, architecture, configuration, workflows, troubleshooting, and source evidence
+- [Static preview](docs/index.html) — dependency-free HTML fallback for local browser preview
+
 ### Installation
 
 - **Using the `skills` CLI**: `npx skills add intellectronica/agent-skills --skill skill-name`
